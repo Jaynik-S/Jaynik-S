@@ -12,8 +12,8 @@ I build stuff for problems I actually run into.
   <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Jaynik-S&repo=SentimentScribe&theme=tokyonight" />
 </a>
 
-<a href="https://github.com/Jaynik-S/PianoAnnotations">
-  <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Jaynik-S&repo=PianoAnnotations&theme=tokyonight" />
+<a href="https://github.com/Jaynik-S/video2pianonotes">
+  <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Jaynik-S&repo=video2pianonotes&theme=tokyonight" />
 </a>
 
 <a href="https://github.com/Jaynik-S/Playgenix">
@@ -35,7 +35,6 @@ I build stuff for problems I actually run into.
 
 | Repository | Description | Language/Technologies |
 |---|---|---|
-| [**videopianonotes**](https://github.com/Jaynik-S/video2pianonotes) | Video-to-piano-annotation pipeline with YouTube/local input, MIDI extraction, and JSON/ASCII/HTML annotations. | Python, Bash, OpenCV, Pygame, MIDIUtil, pretty_midi, yt-dlp |
 | [**LG-Monitor-Input-Switch**](https://github.com/Jaynik-S/LG-Monitor-Input-Switch) | Automated input switching for LG monitors that ignore standard DDC/CI commands. | C++, Python, PowerShell, NVAPI, USB HID, I²C |
 | [**block-site**](https://github.com/Jaynik-S/block-site) | Site-blocking extension upgrade with daily limits, live countdowns, and +5-minute extensions. | TypeScript, Chrome Extension APIs, Jest |
 

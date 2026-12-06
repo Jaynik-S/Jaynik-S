@@ -31,11 +31,12 @@ I build stuff for problems I actually run into.
 | [**UofT_Adventure_Game**](https://github.com/Jaynik-S/UofT_Adventure_Game) | UofT-themed adventure game with campus navigation, item quests, and stamina/inventory management. | Python, Flask, JavaScript, HTML/CSS, JSON, Jinja |
 | [**Toronto_Crime_Visualization**](https://github.com/Jaynik-S/Toronto_Crime_Visualization) | Toronto crime analysis CLI with hierarchy trees, Graphviz visuals, and ranking/search tools. | Python, CSV, Graphviz |
 
-### 🛠️ Open-Source Forks & Experiments
+### 🛠️ Open-Source Forks
 
 | Repository | Description | Language/Technologies |
 |---|---|---|
 | [**videopianonotes**](https://github.com/Jaynik-S/video2pianonotes) | Video-to-piano-annotation pipeline with YouTube/local input, MIDI extraction, and JSON/ASCII/HTML annotations. | Python, Bash, OpenCV, Pygame, MIDIUtil, pretty_midi, yt-dlp |
+| [**LG-Monitor-Input-Switch**](https://github.com/Jaynik-S/LG-Monitor-Input-Switch) | Automated input switching for LG monitors that ignore standard DDC/CI commands. | C++, Python, PowerShell, NVAPI, USB HID, I²C |
 | [**block-site**](https://github.com/Jaynik-S/block-site) | Site-blocking extension upgrade with daily limits, live countdowns, and +5-minute extensions. | TypeScript, Chrome Extension APIs, Jest |
 
 

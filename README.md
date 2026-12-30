@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Jaynik 👋
+# Hey, I'm Jaynik <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px" height="30px" />
 
 **I build solutions for problems I actually run into.**
 

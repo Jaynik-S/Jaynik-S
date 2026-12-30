@@ -22,7 +22,7 @@
       <p>Native YouTube Music desktop app for Windows in ~1.7 MiB — no Electron or WebView.</p>
       <p><code>Rust</code> <code>Win32</code> <code>Windows MediaPlayer</code> <code>yt-dlp</code> · <a href="https://github.com/Jaynik-S/YTune/releases/latest">Release ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/0530ad77-40bb-405a-9e21-f2a04d21cd00" controls muted width="100%"></video>
       </details>
@@ -32,10 +32,10 @@
         <img src="https://raw.githubusercontent.com/Jaynik-S/Aftereval/main/static/icon128.png" width="22" height="22" align="absmiddle" alt="Aftereval" />
         &nbsp;<a href="https://github.com/Jaynik-S/Aftereval">Aftereval</a>
       </h3>
-      <p>Free, unlimited local Chess.com game review in Chrome powered by Stockfish 19 Lite WASM with Top 3 lines and branching.</p>
-      <p><code>JavaScript</code> <code>Stockfish WASM</code> <code>Chrome MV3</code></p>
+      <p>Free, unlimited local Chess.com review in Chrome powered by Stockfish 19 Lite WASM.</p>
+      <p><code>JavaScript</code> <code>Stockfish WASM</code> <code>Chrome MV3</code> · <a href="https://chromewebstore.google.com/detail/aftereval/ijagekelcmhindiakfggiafmafmkldlo">Chrome Store ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/ebc14a13-ec07-49c3-b9dc-1e6323262b59" controls muted width="100%"></video>
       </details>
@@ -50,7 +50,7 @@
       <p>Real-time 2–8 player card game with live shared-table stack splitting, turn undo, and HiGHS Miss Review replays.</p>
       <p><code>TypeScript</code> <code>React</code> <code>Socket.IO</code> <code>PostgreSQL</code> · <a href="https://thodjod.duckdns.org/">Play ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/18677b1a-3ef4-4251-8ab0-012485bb8a9e" controls muted width="100%"></video>
       </details>
@@ -63,7 +63,7 @@
       <p>Featherlight native Windows video player to scrub, trim, and export a clip without leaving playback.</p>
       <p><code>Rust</code> <code>libmpv</code> <code>Win32</code> <code>FFmpeg</code> · <a href="https://github.com/Jaynik-S/Vane/releases/latest">Release ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/0c007266-344a-42eb-9771-baf557968848" controls muted width="100%"></video>
       </details>
@@ -78,7 +78,7 @@
       <p>Chrome extension to detect and save HLS, DASH, and direct web media locally with lossless remuxing and zero transcoding.</p>
       <p><code>TypeScript</code> <code>Chrome MV3</code> <code>Mediabunny</code> <code>OPFS</code></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/fab0efa8-803d-48df-b954-50c50f24974e" controls muted width="100%"></video>
       </details>
@@ -91,7 +91,7 @@
       <p>100% on-device Windows 11 webcam posture monitor that tracks eye/shoulder baseline drift and sends gentle cues.</p>
       <p><code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>ONNX Runtime</code> · <a href="https://github.com/Jaynik-S/Poise/releases/latest">Release ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/2115d01c-3cc8-4e3f-8e6f-a0ea44cc2821" controls muted width="100%"></video>
       </details>
@@ -106,7 +106,7 @@
       <p>Local-first falling-note piano MIDI editor with 88-key playback and visual diff/revert against the original file.</p>
       <p><code>JavaScript</code> <code>HTML5 Canvas</code> <code>Web Audio</code> · <a href="https://jaynik-s.github.io/NoctraMIDI/">Live ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/4ba2462f-eda8-4c15-ad03-cbe72c8189c8" controls muted width="100%"></video>
       </details>
@@ -119,7 +119,7 @@
       <p>Local-first 2D floor planner with continuous collision, click-to-edit clearance pills, and live <code>in</code>/<code>m</code> units.</p>
       <p><code>JavaScript</code> <code>HTML5 Canvas</code> <code>SVG</code> · <a href="https://jaynik-s.github.io/Planform/">Live ↗</a></p>
       <details>
-        <summary>▶ Watch demo</summary>
+        <summary>Watch demo</summary>
         <br />
         <video src="https://github.com/user-attachments/assets/6d298fbd-2934-4c83-9cce-8747eee960f8" controls muted width="100%"></video>
       </details>
